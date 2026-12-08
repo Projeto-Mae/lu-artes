@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lú Artes</title>
+<meta name="claude:search" content="Landing page da Lú Artes, marca de tags, caixinhas, sacolas e lembrancinhas personalizadas feitas à mão. No topo, uma caneta escreve o nome Lú Artes em letra cursiva; o visitante vê as criações em cartões com abinhas, uma galeria e faz o pedido por um botão de WhatsApp fixo. Visual claro em creme e rosado, com vermelho-frutado, verde-pistache e dourado.">
+<meta name="description" content="Tags, caixinhas, sacolas e lembrancinhas personalizadas, feitas à mão pela Lú. Peça pelo WhatsApp.">
+<meta name="theme-color" content="#FFF8EE">
+<link rel="icon" href="img/lu-monograma.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: carinhosa, alegre, artesanal
+   IDEA a caneta da Lú escrevendo o nome de quem vai receber o presente
+   PICTURE topo em tela cheia: caneta escreve "Lú Artes" ao lado das tags reais
+   COLOUR creme e rosado claros; vermelho-frutado, verde-pistache e dourado da fita
+   TYPE marca em cursiva desenhada (Dancing Script) + Outfit (títulos) + Figtree (texto)
+   LAYOUT segue o modelo: foto cheia, texto+foto, cartões com abas, banda escura, abas numeradas, galeria, chamada final */
+:root{color-scheme:light;--cream:#FFF8EE;--blush:#F8E6DE;--berry:#B3213F;--berry-d:#8A1730;--pista:#D7E8C0;--gold:#E2AE3C;--ink:#2A1B17;--soft:#665650;--wa:#25D366;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 "Figtree",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Outfit",system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,48px)}
+h3{font-size:22px}
+p{margin:0}
+.band{padding:clamp(64px,8vw,108px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px "Outfit",sans-serif;text-decoration:none;background:var(--pista);color:var(--ink);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#C6DEA6}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.red{background:var(--berry);color:#fff}
+.btn.red:hover{background:var(--berry-d)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.doodle{width:86px;height:86px;margin:0 auto 14px;display:block}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(5vw,16px);transition:background .25s,box-shadow .25s}
+header.solid{background:rgba(255,248,238,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(42,27,23,.08)}
+.hlogo{display:block;width:150px;opacity:0;transition:opacity .3s}
+header.solid .hlogo,.nohero .hlogo{opacity:1}
+.pill{display:flex;gap:4px;background:#fff;border-radius:999px;padding:5px;box-shadow:0 4px 18px rgba(42,27,23,.1)}
+.pill a{text-decoration:none;font:500 15px "Outfit",sans-serif;padding:9px 15px;border-radius:999px}
+.pill a:hover{background:var(--blush)}
+.pill a.go{background:var(--berry);color:#fff;display:flex;align-items:center;gap:7px}
+.pill a.go svg{width:16px;height:16px}
+@media(max-width:700px){.pill a:not(.go){display:none}.hlogo{width:120px}}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,860px);display:flex;align-items:center;background:var(--cream) url(img/hero-wide.jpg) 70% center/cover no-repeat;padding:110px max(5vw,16px) 70px}
+.hero .in{width:100%}
+.hero-txt{max-width:600px}
+.hero h1{margin:0 0 8px}
+.hero h1 svg{width:min(100%,600px);height:auto;overflow:visible}
+.hero p{font-size:19px;color:#3d2c25;max-width:28em;margin-bottom:28px}
+.hero-m{display:none}
+.hero-m img{width:100%;height:auto}
+@media(max-width:860px){
+  .hero{background:linear-gradient(170deg,#FFF8EE 40%,#F7DED4);min-height:0;display:block;padding-bottom:0}
+  .hero-m{display:block;margin:28px -8px 0}
+}
+
+/* lugar */
+.place .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.place-img{border-radius:var(--r);overflow:hidden;aspect-ratio:1/1.05}
+.place-img img{width:100%;height:100%;object-fit:cover}
+.place-txt{text-align:center;max-width:470px;margin:0 auto}
+.place-txt p{color:var(--soft);margin-top:18px}
+@media(max-width:780px){.place .in{grid-template-columns:1fr}.place-img{aspect-ratio:4/3.4}}
+
+/* abas */
+.blush{background:var(--blush)}
+.head{text-align:center;max-width:620px;margin:0 auto 54px}
+.head p{color:var(--soft);margin-top:14px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+.tcard{position:relative;margin-top:36px}
+.tabs .tcard:nth-child(2){margin-top:90px}
+.tabs .tcard:nth-child(3){margin-top:56px}
+.tab{position:absolute;top:-35px;left:0;height:36px;padding:0 18px;display:flex;align-items:center;border-radius:14px 14px 0 0;font:600 15px "Outfit",sans-serif;background:var(--c);color:var(--t,var(--ink))}
+.tbody{background:var(--c);color:var(--t,var(--ink));border-radius:0 var(--r) var(--r) var(--r);padding:18px 18px 24px;display:flex;flex-direction:column;gap:12px}
+.tbody p{font-size:15.5px;opacity:.88}
+.tbody a{font:600 15px "Outfit",sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.tbody a:hover{gap:10px}
+.shot{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3.6;background:linear-gradient(160deg,#FFF8EE,#F7DED4)}
+.shot img.cover{width:100%;height:100%;object-fit:cover}
+.cut{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;filter:drop-shadow(0 12px 14px rgba(90,30,30,.3))}
+.fan img{position:absolute;height:76%;top:13%;width:auto;filter:drop-shadow(0 10px 12px rgba(90,30,30,.3))}
+.fan img:nth-child(1){left:8%;transform:rotate(-12deg)}
+.fan img:nth-child(2){right:8%;transform:rotate(11deg)}
+.fan img:nth-child(3){left:50%;translate:-50% 0;top:9%}
+.duo img{position:absolute;height:80%;top:10%;width:auto;filter:drop-shadow(0 10px 12px rgba(90,30,30,.3))}
+.duo img:nth-child(1){left:10%;transform:rotate(-5deg)}
+.duo img:nth-child(2){right:8%;height:70%;top:18%;transform:rotate(8deg)}
+@media(max-width:900px){.tabs{grid-template-columns:1fr;max-width:520px;margin:0 auto}.tabs .tcard:nth-child(n){margin-top:44px}}
+
+/* banda escura */
+.photo{position:relative;color:#fff;text-align:center;background:#2a1b17 var(--img) center/cover no-repeat}
+.photo::before{content:"";position:absolute;inset:0;background:rgba(32,18,16,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.photo .in{position:relative;max-width:760px}
+.photo p{color:#F1E6E0;font-size:18px;margin:18px auto 30px;max-width:620px}
+.steps{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+.steps li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 16px;font:500 15px "Outfit",sans-serif}
+
+/* abas numeradas */
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+.notes .tcard:nth-child(2){margin-top:110px}
+.notes .tcard:nth-child(3){margin-top:30px}
+.notes .tbody{padding:24px;min-height:210px;gap:14px}
+.notes .tbody p{font-size:17px}
+.notes .tbody strong{font:600 20px "Outfit",sans-serif}
+@media(max-width:900px){.notes{grid-template-columns:1fr;max-width:520px;margin:0 auto}.notes .tcard:nth-child(n){margin-top:44px}.notes .tbody{min-height:0}}
+
+/* galeria */
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{position:relative;flex:0 0 min(360px,78vw);margin:0;scroll-snap-align:start;border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.7;background:var(--c,linear-gradient(160deg,#FFF8EE,#F7DED4))}
+.gal figure img.cover{width:100%;height:100%;object-fit:cover}
+.gal figure img.cut{inset:10%;width:80%;height:80%}
+.gal-nav{display:flex;gap:10px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.gal-nav .btn{margin-right:auto}
+.gal-nav button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.gal-nav button:hover{background:var(--ink);color:#fff}
+.gal-nav button svg{width:20px;height:20px}
+.gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.gal-head p{color:var(--soft);max-width:420px}
+
+/* final */
+.final{padding-block:clamp(90px,12vw,150px)}
+.final h2{font-size:clamp(34px,5vw,56px)}
+
+footer{background:var(--cream);padding:52px max(5vw,16px) 104px;border-top:1px solid rgba(42,27,23,.08)}
+footer .in{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+footer img{width:190px}
+footer p{color:var(--soft);font-size:15px;margin-top:10px}
+footer b{font:600 16px "Outfit",sans-serif;display:block;margin-bottom:8px}
+footer a{text-decoration:none;color:var(--soft);font-size:15px;display:block;padding:3px 0}
+footer a:hover{color:var(--berry)}
+@media(max-width:700px){footer .in{grid-template-columns:1fr}}
+
+/* whatsapp flutuante */
+.wa{position:fixed;z-index:60;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -6px rgba(37,211,102,.75);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:34px;height:34px}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);z-index:-1;animation:ping 2.4s ease-out infinite}
+.wa span{position:absolute;right:74px;white-space:nowrap;background:#fff;color:var(--ink);font:500 14px "Outfit",sans-serif;padding:8px 14px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.15);opacity:0;transform:translateX(6px);transition:.2s;pointer-events:none}
+.wa:hover span{opacity:1;transform:none}
+@keyframes ping{from{transform:scale(1);opacity:.5}to{transform:scale(1.7);opacity:0}}
+
+/* escrita da caneta */
+#sig .g{transition:fill-opacity .45s ease}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wa::before{animation:none}.btn,.wa{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C9 3 3.3 8.7 3.3 15.73c0 2.25.6 4.45 1.72 6.38L3.2 28.8l6.86-1.8a12.7 12.7 0 0 0 5.98 1.52h.01c7.03 0 12.74-5.7 12.74-12.74C28.8 8.7 23.07 3 16.04 3Zm0 23.37h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-4.07 1.07 1.09-3.97-.25-.4a10.57 10.57 0 0 1-1.62-5.63c0-5.84 4.76-10.6 10.62-10.6 2.83 0 5.5 1.1 7.5 3.11a10.53 10.53 0 0 1 3.1 7.5c0 5.85-4.760 10.63-10.57 10.63Zm5.82-7.95c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.56-1.58-.95-.85-1.59-1.89-1.77-2.21-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.3 3.3c.17.21 2.26 3.45 5.48 4.84.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="penheart" viewBox="0 0 120 120">
+    <path d="M22 84c10-30 34-18 26-2-6 12-26 6-14-14 10-16 36-14 44-2" fill="none" stroke="#E2AE3C" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(78 66) rotate(38) scale(.11)"><path d="M0 0 L-38 -150 Q0 -190 38 -150 Z" fill="#E2AE3C"/><rect x="-46" y="-215" width="92" height="70" rx="12" fill="#2A1B17"/><rect x="-52" y="-700" width="104" height="500" rx="46" fill="#B3213F"/><rect x="-52" y="-560" width="104" height="34" fill="#E2AE3C"/></g>
+    <path d="M60 30c-5-6-14-4-14 3 0 6 8 10 14 15 6-5 14-9 14-15 0-7-9-9-14-3Z" fill="#B3213F"/>
+  </symbol>
+</svg>
+
+<header id="top">
+  <a href="#inicio" aria-label="Lú Artes, início"><img class="hlogo" src="img/lu-artes-logo.svg" alt="Lú Artes"></a>
+  <nav class="pill" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#criacoes">Criações</a>
+    <a href="#galeria">Galeria</a>
+    <a class="go" data-wa href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="in">
+      <div class="hero-txt">
+        <h1 aria-label="Lú Artes"><svg id="sig" viewBox="-110 120 4050 1140" role="img" aria-label="Lú Artes"><defs><g id="pen-s">
+  <path d="M0 0 L-38 -150 Q0 -190 38 -150 Z" fill="#E2AE3C"/>
+  <path d="M0 -6 L0 -110" stroke="#8a5f12" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="0" cy="-112" r="11" fill="#8a5f12"/>
+  <rect x="-46" y="-215" width="92" height="70" rx="12" fill="#2A1B17"/>
+  <rect x="-52" y="-700" width="104" height="500" rx="46" fill="#B3213F"/>
+  <rect x="-52" y="-560" width="104" height="34" fill="#E2AE3C"/>
+  <path d="M30 -690 h22 v330 a10 10 0 0 1 -20 0 Z" fill="#E2AE3C"/>
+</g></defs><path class="g" d="M437 1007Q400 1007 354.0 992.0Q308 977 259.5 956.0Q211 935 165 916Q140 943 111.0 958.0Q82 973 49 973Q14 973 -11.5 957.5Q-37 942 -50.5 920.0Q-64 898 -64 880Q-64 860 -46.0 845.0Q-28 830 18 830Q45 830 77.5 835.5Q110 841 144 850Q167 810 186.5 756.0Q206 702 225.0 642.5Q244 583 263 526Q213 509 186.0 478.5Q159 448 159 417Q159 397 169.0 377.5Q179 358 198.0 344.5Q217 331 243 331Q230 347 226.5 367.0Q223 387 223 399Q223 432 238.0 455.0Q253 478 275 491Q294 434 315.5 381.5Q337 329 363.5 288.5Q390 248 422.5 224.0Q455 200 496 200Q519 200 544.5 209.5Q570 219 588.5 242.0Q607 265 607 308Q607 342 592.5 381.0Q578 420 547.0 455.5Q516 491 467.5 514.5Q419 538 350 540Q348 540 345.5 540.0Q343 540 341 540Q322 598 301.0 657.0Q280 716 256.0 770.0Q232 824 204 866Q243 877 290.5 891.0Q338 905 385.5 914.5Q433 924 469 924Q493 924 513.5 918.5Q534 913 557 902Q537 958 507.5 982.5Q478 1007 437 1007ZM39 936Q65 936 81.0 924.5Q97 913 113 896Q82 885 55.0 877.5Q28 870 8 870Q-11 870 -19.5 877.0Q-28 884 -28 894Q-28 910 -8.0 923.0Q12 936 39 936ZM352 507Q396 504 430.0 479.0Q464 454 488.0 419.0Q512 384 524.5 347.5Q537 311 537 284Q537 258 527.0 248.5Q517 239 504 239Q475 239 449.0 276.0Q423 313 399.5 373.5Q376 434 352 507Z" fill="#B3213F"/><path class="g" d="M686 950Q652 950 630.5 918.5Q609 887 609 846Q609 818 618.0 780.0Q627 742 641.5 706.0Q656 670 671.5 646.0Q687 622 700 622Q707 622 721.5 629.5Q736 637 747 648Q736 664 720.5 697.0Q705 730 693.0 768.0Q681 806 681 837Q681 841 682.5 856.0Q684 871 690.0 884.0Q696 897 711 897Q728 897 747.5 878.5Q767 860 787.5 830.5Q808 801 827.5 767.0Q847 733 862.5 701.0Q878 669 888 647Q897 648 911.5 652.0Q926 656 937.0 662.5Q948 669 948 681Q948 684 938.5 705.5Q929 727 916.5 757.0Q904 787 894.5 818.5Q885 850 885 874Q885 888 890.5 898.5Q896 909 912 909Q933 909 962.0 890.0Q991 871 1022.0 835.0Q1053 799 1077 749L1092 761Q1070 815 1035.0 858.0Q1000 901 960.0 925.5Q920 950 882 950Q853 950 838.5 936.5Q824 923 819.0 901.5Q814 880 813 858Q813 853 813.0 847.5Q813 842 813 838Q796 865 776.0 890.5Q756 916 733.5 933.0Q711 950 686 950ZM855 550Q842 545 836.5 533.5Q831 522 831 517Q831 509 841.0 490.5Q851 472 867.0 451.5Q883 431 900.5 416.5Q918 402 934 402Q945 402 953.5 409.5Q962 417 964 437Q929 471 902.5 496.5Q876 522 855 550Z" fill="#B3213F"/><path class="g" d="M1357 1007Q1327 991 1319.0 974.0Q1311 957 1311 945Q1311 918 1330.5 872.5Q1350 827 1383.0 768.0Q1416 709 1458 645Q1427 643 1399.0 642.0Q1371 641 1327 641H1311Q1325 605 1355.5 590.5Q1386 576 1427 576Q1444 576 1462.5 578.0Q1481 580 1501 582Q1551 510 1599.5 446.0Q1648 382 1691.5 330.5Q1735 279 1769 246Q1817 198 1839 198Q1853 198 1870.5 209.0Q1888 220 1907 237Q1897 245 1881.5 278.0Q1866 311 1848.5 361.5Q1831 412 1813.5 472.0Q1796 532 1782.0 594.0Q1768 656 1759.5 712.5Q1751 769 1751 812Q1751 852 1759.0 871.5Q1767 891 1786 891Q1809 891 1843.0 856.0Q1877 821 1919 742L1937 761Q1906 843 1856.5 896.0Q1807 949 1751 949Q1703 949 1683.0 907.5Q1663 866 1663 794Q1663 771 1666.0 742.0Q1669 713 1676 670Q1632 663 1598.0 659.0Q1564 655 1533 651Q1485 736 1440.0 827.0Q1395 918 1357 1007ZM1686 621Q1699 562 1716.5 501.5Q1734 441 1753.5 385.5Q1773 330 1792 286Q1762 310 1725.0 355.0Q1688 400 1647.5 461.0Q1607 522 1565 594Q1595 600 1625.0 607.0Q1655 614 1686 621Z" fill="#B3213F"/><path class="g" d="M2127 946Q2090 946 2067.0 926.5Q2044 907 2044 874Q2044 846 2058.0 814.0Q2072 782 2086.5 751.0Q2101 720 2101 696Q2101 673 2086.0 657.5Q2071 642 2051 632Q2029 687 2001.5 738.5Q1974 790 1957 819L1942 790Q1956 764 1979.0 716.0Q2002 668 2023 609Q2013 599 2013 582Q2013 556 2029.0 533.0Q2045 510 2060 510Q2072 510 2077.5 523.5Q2083 537 2083 542Q2083 547 2078.5 560.0Q2074 573 2072 579Q2073 590 2089.5 600.5Q2106 611 2127.0 625.0Q2148 639 2164.0 660.0Q2180 681 2180 713Q2180 742 2167.0 772.0Q2154 802 2141.0 828.0Q2128 854 2128 873Q2128 887 2135.5 891.5Q2143 896 2153 896Q2177 896 2203.0 881.5Q2229 867 2254.0 844.0Q2279 821 2298.0 795.5Q2317 770 2327 749L2351 767Q2332 810 2296.0 851.5Q2260 893 2216.0 919.5Q2172 946 2127 946Z" fill="#B3213F"/><path class="g" d="M2396 966Q2352 966 2325.0 940.0Q2298 914 2298 861Q2298 820 2313.5 759.0Q2329 698 2353 633Q2346 631 2336.5 629.5Q2327 628 2318 624V593Q2334 595 2344.5 596.0Q2355 597 2366 598Q2387 545 2411.5 495.5Q2436 446 2460.5 407.0Q2485 368 2507.0 345.5Q2529 323 2546 323Q2556 323 2565.0 330.5Q2574 338 2574 352Q2574 372 2553.5 409.0Q2533 446 2503.0 495.5Q2473 545 2445 601Q2453 601 2461.0 601.0Q2469 601 2476 601Q2520 601 2555.5 599.5Q2591 598 2628 594V627Q2573 632 2527.0 635.0Q2481 638 2439 639Q2436 639 2433.0 639.0Q2430 639 2427 639Q2406 688 2390.5 739.5Q2375 791 2375 840Q2375 881 2388.0 898.0Q2401 915 2429 915Q2479 915 2531.5 869.5Q2584 824 2623 746L2637 756Q2611 815 2572.5 863.0Q2534 911 2489.0 938.5Q2444 966 2396 966Z" fill="#B3213F"/><path class="g" d="M2709 964Q2645 964 2610.5 929.5Q2576 895 2576 843Q2576 799 2598.5 749.5Q2621 700 2659.0 656.5Q2697 613 2743.0 586.0Q2789 559 2835 559Q2861 559 2884.5 572.5Q2908 586 2908 626Q2908 664 2886.0 697.0Q2864 730 2827.0 756.0Q2790 782 2745.5 798.5Q2701 815 2656 820Q2655 824 2654.5 828.5Q2654 833 2654 843Q2654 848 2655.5 860.5Q2657 873 2664.0 887.0Q2671 901 2687.0 911.0Q2703 921 2731 921Q2773 921 2815.5 897.5Q2858 874 2895.5 835.0Q2933 796 2958 748L2978 764Q2951 824 2908.5 869.0Q2866 914 2814.5 939.0Q2763 964 2709 964ZM2667 783Q2693 780 2725.0 765.0Q2757 750 2786.5 727.0Q2816 704 2835.0 676.5Q2854 649 2854 621Q2854 610 2850.0 606.0Q2846 602 2837 602Q2814 602 2789.0 618.5Q2764 635 2740.0 661.5Q2716 688 2697.0 720.0Q2678 752 2667 783Z" fill="#B3213F"/><path class="g" d="M3051 971Q3001 971 2970.5 950.5Q2940 930 2927.0 898.5Q2914 867 2914 834Q2914 805 2922.0 789.0Q2930 773 2942.0 765.5Q2954 758 2964.5 754.0Q2975 750 2980 745Q3005 719 3031.5 684.5Q3058 650 3077 608V598Q3077 558 3090.5 541.5Q3104 525 3122 525Q3134 525 3139.5 531.0Q3145 537 3146 545Q3146 551 3143.5 559.0Q3141 567 3141 581Q3141 611 3155.5 649.5Q3170 688 3184.5 731.0Q3199 774 3199 819Q3199 831 3198.0 841.0Q3197 851 3195 860Q3226 852 3256.0 825.5Q3286 799 3313 747L3325 756Q3306 813 3270.0 847.5Q3234 882 3186 890Q3170 931 3133.5 951.0Q3097 971 3051 971ZM3044 927Q3064 927 3081.0 917.0Q3098 907 3108 888Q3067 879 3034.0 856.0Q3001 833 2983 809Q2969 812 2969 836Q2969 869 2988.0 898.0Q3007 927 3044 927ZM3116 858Q3118 851 3118.5 841.5Q3119 832 3119 827Q3118 782 3107.0 738.0Q3096 694 3085 648Q3067 679 3043.0 715.0Q3019 751 2998 773Q3014 800 3045.0 824.0Q3076 848 3116 858Z" fill="#B3213F"/><path class="sw" d="M1240 1105 C 1800 1185, 2650 1160, 3400 1020" fill="none" stroke="#E2AE3C" stroke-width="46" stroke-linecap="round"/><g id="penmove" transform="translate(3400 1020) rotate(38)"><use href="#pen-s"/></g></svg></h1>
+        <p>Tags, caixinhas e lembrancinhas personalizadas, feitas à mão para dizer a quem você ama: pensei em você.</p>
+        <a class="btn red" data-wa href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero personalizar o meu</a>
+      </div>
+      <div class="hero-m"><img src="img/hero-tags.webp" width="1244" height="1254" alt="Tags de Natal personalizadas da Lú Artes e caixinha do Dia dos Professores"></div>
+    </div>
+  </section>
+
+  <section class="band place" id="sobre">
+    <div class="in">
+      <div class="place-img"><img src="img/lembrancinha-natal.webp" alt="Lembrancinhas de Natal com cartão de agradecimento e chocolate" loading="lazy"></div>
+      <div class="place-txt">
+        <svg class="doodle" aria-hidden="true"><use href="#penheart"/></svg>
+        <h2>Feito à mão para quem você ama</h2>
+        <p>Antes de abrir, quem recebe já sente o cuidado. Na Lú Artes, cada tag, caixinha e embalagem ganha o nome, a frase e o tema certos para a ocasião.</p>
+        <p>O presente pode ser simples. O cuidado, não.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band blush" id="criacoes">
+    <div class="in">
+      <div class="head">
+        <h2>O que a Lú cria para você</h2>
+        <p>Tudo sob encomenda: você escolhe a peça, conta a ocasião e a Lú cuida de cada detalhe.</p>
+      </div>
+      <div class="tabs">
+        <article class="tcard" style="--c:var(--berry);--t:#fff">
+          <span class="tab">Tags com nome</span>
+          <div class="tbody">
+            <div class="shot fan">
+              <img src="img/tag-rena.webp" alt="Tag Com carinho com rena">
+              <img src="img/tag-biscoito.webp" alt="Tag Do nosso coração para o seu">
+              <img src="img/tag-papai.webp" alt="Tag Que seu Natal seja especial">
+            </div>
+            <p>Seu nome no “De:”, uma frase que abraça e um tema que combina com a data. Qualquer pacote vira presente.</p>
+            <a data-wa data-msg="Olá, Lú! Vi o site e quero encomendar tags personalizadas." href="#" target="_blank" rel="noopener">Quero tags <svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="tcard" style="--c:#fff">
+          <span class="tab">Lembrancinhas</span>
+          <div class="tbody">
+            <div class="shot"><img class="cover" src="img/lembrancinha-natal.webp" alt="Lembrancinhas com cartão e chocolate"></div>
+            <p>Cartão com texto escrito para a ocasião e um docinho dentro. Perfeitas para agradecer clientes, equipe e amigos.</p>
+            <a data-wa data-msg="Olá, Lú! Vi o site e quero encomendar lembrancinhas com mensagem." href="#" target="_blank" rel="noopener">Quero lembrancinhas <svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="tcard" style="--c:var(--pista)">
+          <span class="tab">Caixinhas e sacolas</span>
+          <div class="tbody">
+            <div class="shot"><img class="cover" src="img/sacola-perola.webp" alt="Sacola kraft com nome em letras coloridas, laço e tag"></div>
+            <p>Caixinhas temáticas e sacolas kraft com o nome de quem vai receber. Encantam em kits, festas e volta às aulas.</p>
+            <a data-wa data-msg="Olá, Lú! Vi o site e quero encomendar caixinhas ou sacolas personalizadas." href="#" target="_blank" rel="noopener">Quero caixinhas e sacolas <svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band photo" style="--img:url(img/colecao-tags.webp)">
+    <div class="in">
+      <h2>Do seu pedido ao sorriso de quem recebe</h2>
+      <p>Você chama a Lú no WhatsApp, conta a ocasião e escolhe nome, frase e tema. Valor e prazo são combinados antes de começar, e tudo é feito à mão para você.</p>
+      <ul class="steps"><li>Chame no WhatsApp</li><li>Escolha os detalhes</li><li>Combine valor e prazo</li><li>Presenteie e emocione</li></ul>
+      <a class="btn" data-wa href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Começar meu pedido</a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="in">
+      <div class="head">
+        <svg class="doodle" aria-hidden="true"><use href="#penheart"/></svg>
+        <h2>Por que escolher a Lú Artes</h2>
+      </div>
+      <div class="notes">
+        <article class="tcard" style="--c:var(--berry);--t:#fff"><span class="tab">01</span><div class="tbody"><strong>Feito à mão, peça por peça</strong><p>Cada detalhe é preparado, montado e conferido com carinho antes de chegar até você.</p></div></article>
+        <article class="tcard" style="--c:var(--blush)"><span class="tab">02</span><div class="tbody"><strong>Do seu jeito</strong><p>Nomes, frases, cores e tema escolhidos para quem vai receber. Não sabe o que escrever? A Lú sugere.</p></div></article>
+        <article class="tcard" style="--c:var(--pista)"><span class="tab">03</span><div class="tbody"><strong>Pertinho de você</strong><p>Você fala direto com a Lú pelo WhatsApp, sem robô e sem formulário. Para presentes, festas, escolas e empresas.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band blush" id="galeria">
+    <div class="in">
+      <div class="gal-head"><h2>Um pouquinho das criações</h2><p>Peças reais feitas pela Lú, cada uma pensada para alguém especial.</p></div>
+      <div class="gal" id="gal" tabindex="0" aria-label="Galeria de criações. Use as setas para navegar.">
+        <figure><img class="cover" src="img/colecao-tags.webp" alt="Coleção de tags de Natal personalizadas"></figure>
+        <figure><img class="cut" src="img/tag-amor.webp" alt="Tag Espalhe mais amor neste Natal com fita dourada"></figure>
+        <figure><img class="cover" src="img/pasta-perola.webp" alt="Pasta kraft com nome em letras coloridas e laço"></figure>
+        <figure style="--c:var(--pista)"><img class="cut" src="img/tag-rena.webp" alt="Tag Com carinho com rena"></figure>
+        <figure><img class="cover" src="img/lembrancinha-natal.webp" alt="Lembrancinhas de Natal com chocolate"></figure>
+        <figure style="--c:#fff"><img class="cut" src="img/caixa-professores.webp" alt="Caixinha do Dia dos Professores"></figure>
+        <figure><img class="cut" src="img/tag-biscoito.webp" alt="Tag Do nosso coração para o seu"></figure>
+        <figure><img class="cover" src="img/sacola-perola.webp" alt="Sacola kraft personalizada com nome"></figure>
+        <figure style="--c:var(--pista)"><img class="cut" src="img/tag-papai.webp" alt="Tag Que seu Natal seja especial"></figure>
+      </div>
+      <div class="gal-nav">
+        <a class="btn red" data-wa data-msg="Olá, Lú! Vi a galeria do site e quero uma peça assim." href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero uma assim</a>
+        <button type="button" id="prev" aria-label="Foto anterior"><svg style="transform:scaleX(-1)"><use href="#arrow"/></svg></button>
+        <button type="button" id="next" aria-label="Próxima foto"><svg><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band photo final" style="--img:url(img/lembrancinha-natal.webp)">
+    <div class="in">
+      <svg class="doodle" aria-hidden="true"><use href="#penheart"/></svg>
+      <h2>Tudo pronto para emocionar alguém?</h2>
+      <p>Conte para a Lú a ocasião. Ela te ajuda a escolher o tema e a frase, e cria tudo à mão para você.</p>
+      <a class="btn" data-wa href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Fazer meu pedido</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <div><img src="img/lu-artes-logo.svg" alt="Lú Artes"><p>Tags, caixinhas, sacolas e lembrancinhas personalizadas, feitas à mão com carinho.</p></div>
+    <div><b>Navegue</b><a href="#sobre">Sobre</a><a href="#criacoes">Criações</a><a href="#galeria">Galeria</a></div>
+    <div><b>Contato</b><a data-wa href="#" target="_blank" rel="noopener">Pedidos pelo WhatsApp</a><p>© <span id="ano">2026</span> Lú Artes</p></div>
+  </div>
+</footer>
+
+<a class="wa" data-wa href="#" target="_blank" rel="noopener" aria-label="Fazer pedido pelo WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg><span>Fazer meu pedido</span></a>
+
+<script>
+{
+  /* WhatsApp da Lú: 55 + DDD + número, só números. Ex.: 5511987654321 */
+  const WHATSAPP = "5524993080984";
+  const MSG = "Olá, Lú! Vi o site da Lú Artes e quero fazer um pedido personalizado.";
+  for (const a of document.querySelectorAll("[data-wa]")) {
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg || MSG);
+  }
+  document.getElementById("ano").textContent = new Date().getFullYear();
+
+  const head = document.getElementById("top");
+  const onScroll = () => head.classList.toggle("solid", window.scrollY > 40);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* caneta escrevendo o nome */
+  const sig = document.getElementById("sig");
+  const pen = document.getElementById("penmove");
+  const parts = [...sig.querySelectorAll(".g, .sw")];
+  const rest = pen.getAttribute("transform");
+  if (!reduce && parts.length) {
+    const info = parts.map(p => {
+      const len = p.getTotalLength();
+      p.style.strokeDasharray = len + " " + len;
+      p.style.strokeDashoffset = len;
+      if (p.classList.contains("g")) { p.style.fillOpacity = 0; p.setAttribute("stroke", "#B3213F"); p.setAttribute("stroke-width", "9"); }
+      return { p, len, dur: p.classList.contains("sw") ? 650 : Math.max(260, Math.min(620, len * 0.11)) };
+    });
+    let i = 0, t0 = null;
+    const tick = ts => {
+      if (t0 === null) t0 = ts;
+      const it = info[i];
+      const k = Math.min(1, (ts - t0) / it.dur);
+      const e = k < .5 ? 2 * k * k : 1 - ((-2 * k + 2) ** 2) / 2;
+      it.p.style.strokeDashoffset = it.len * (1 - e);
+      const pt = it.p.getPointAtLength(it.len * e);
+      pen.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ") rotate(38)");
+      if (k >= 1) {
+        if (it.p.classList.contains("g")) it.p.style.fillOpacity = 1;
+        i++; t0 = null;
+        if (i >= info.length) { pen.setAttribute("transform", rest); return; }
+      }
+      requestAnimationFrame(tick);
+    };
+    setTimeout(() => requestAnimationFrame(tick), 350);
+  }
+
+  const gal = document.getElementById("gal");
+  const step = dir => {
+    const f = gal.querySelector("figure");
+    const w = f ? f.getBoundingClientRect().width + 18 : 300;
+    gal.scrollBy({ left: dir * w, behavior: reduce ? "auto" : "smooth" });
+  };
+  document.getElementById("prev").addEventListener("click", () => step(-1));
+  document.getElementById("next").addEventListener("click", () => step(1));
+  gal.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+  });
+}
+</script>
+</body>
+</html>
